@@ -1,5 +1,5 @@
 [project]
-name = "mcp_server_c8y"
+name = "iflow-mcp_Cumulocity-mcp_server_c8y"
 version = "0.1.22"
 description = "A Python-based MCP server for Cumulocity IoT platform integration"
 readme = "README.md"
